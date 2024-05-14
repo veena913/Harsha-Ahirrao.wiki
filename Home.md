@@ -10,3 +10,4 @@ AWS Certified SysOps Administrator—Associate
 Qualification
 BE / BTech/MCA degree, preferably in the field of either Computer Science, Electronics or Mechatronics.
 AWS certifications (e.g., AWS Certified Solutions Architect, AWS Certified DevOps Engineer) are preferred.
+contact: 9518536229, hr@dcconsultants.in
